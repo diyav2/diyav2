@@ -1,8 +1,7 @@
 ## Hi!
-Currently working on two orthopedic biotech projects and a social sciences project.  
-I know python, mathematica, java, and a bit of c++.  
-I have experience with biotech, ML, electrical engineering, microelectronics, and embedded systems.
-
+Currently working on three projects in biomedical technology.
+I know python, c++, java, and a little bit of wolfram language.
+Other than straight-up software programming, I spend a lot of time working with circuits.
 
 <!--
 **diyav2/diyav2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
